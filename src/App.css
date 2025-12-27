@@ -1,0 +1,84 @@
+#root {
+  max-width: 100%;
+  margin: 0px;
+  padding: 0px;
+  /* text-align: center; */
+}
+ 
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  width: 420px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  gap: 4px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.cell {
+  width: 36px;
+  height: 36px;
+  background: #3a3a3a;
+  color: white;
+  border: 1px solid #ddd;
+  text-align: center;
+  font-size: 16px;
+}
+
+.cell.invalid {
+  background: #ffd6d6;
+  color: #000;
+  border-color: red;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+button {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.primary {
+  background: #2563eb;
+  color: white;
+}
+
+.danger {
+  background: #ef4444;
+  color: white;
+}
+
+.message {
+  font-weight: bold;
+  margin-top: 8px;
+}
